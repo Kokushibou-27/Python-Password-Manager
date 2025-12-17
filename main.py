@@ -26,7 +26,6 @@ def load_passwords(filename):
     with open(filename, "r") as f:
         for line in f:
             try:
-                # Split only on the first colon
                 site, enc_pass = line.strip().split(":", 1)
                 passwords[site] = enc_pass
             except ValueError:
